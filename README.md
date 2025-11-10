@@ -17,3 +17,6 @@ Las tareas se guardan en **localStorage** para persistencia.
 Implementé un Custom Hook llamado useLocalStorage que sincroniza el estado de React con el almacenamiento 
 local usando useEffect. Así se guarda automáticamente cada cambio de tareas.
 
+Parea ejecutar seria 
+npm install
+npm run dev
